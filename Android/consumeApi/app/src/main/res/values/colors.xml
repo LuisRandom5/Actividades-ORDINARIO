@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#673AB7</color> <!-- Deep Purple -->
+    <color name="colorPrimaryDark">#512DA8</color> <!-- Darker Deep Purple -->
+    <color name="colorAccent">#FF9800</color> <!-- Orange -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="textColorPrimary">#212121</color>
+    <color name="textColorSecondary">#757575</color>
+</resources>
